@@ -24,12 +24,11 @@ This project explores customer satisfaction data to identify trends, understand 
 To be updated after completing the analysis.
 
 ## Dashboard
-Dashboard screenshots will be included here.
-
-## Conclusion
-This project demonstrates the application of data analytics and visualization techniques to support better business decisions.
 ## Dashboard Preview
 
 ![Customer Satisfaction Dashboard](DASH.png)
 
 ![Customer Satisfaction Dashboard](DASH2.png)
+
+## Conclusion
+This project demonstrates the application of data analytics and visualization techniques to support better business decisions.
