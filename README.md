@@ -31,3 +31,5 @@ This project demonstrates the application of data analytics and visualization te
 ## Dashboard Preview
 
 ![Customer Satisfaction Dashboard](DASH.png)
+
+![Customer Satisfaction Dashboard](DASH2.png)
