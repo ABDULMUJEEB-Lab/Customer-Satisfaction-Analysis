@@ -20,9 +20,6 @@ This project explores customer satisfaction data to identify trends, understand 
 4. Data visualization
 5. Insights and recommendations
 
-## Key Insights
-To be updated after completing the analysis.
-
 ## Dashboard
 ## Dashboard Preview
 
@@ -30,5 +27,24 @@ To be updated after completing the analysis.
 
 ![Customer Satisfaction Dashboard](DASH2.png)
 
+## Key Findings
+
+Based on the dashboard analysis:
+
+1. **Customer Base:** The dataset contains 120 customers.
+2. **Average Satisfaction:** The average customer satisfaction score is 5.
+3. **High Satisfaction:** 33 customers fall within the high-satisfaction category.
+4. **Purchase Rate:** The dashboard reports a 100% purchase rate.
+5. **Customer Segmentation:** Customers are distributed across low, medium and high loyalty categories.
+
+## Business Recommendations
+
+- Continue monitoring customer satisfaction levels.
+- Investigate the factors influencing customer satisfaction.
+- Develop strategies to strengthen customer loyalty.
+- Use customer segmentation to support targeted marketing.
+- Monitor purchasing behaviour to identify opportunities for business growth.
+
 ## Conclusion
-This project demonstrates the application of data analytics and visualization techniques to support better business decisions.
+
+This project demonstrates how Power BI can transform customer data into interactive visual insights that support customer experience analysis and business decision-making.
