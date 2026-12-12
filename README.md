@@ -23,9 +23,9 @@ This project explores customer satisfaction data to identify trends, understand 
 ## Dashboard
 ## Dashboard Preview
 
-![Customer Satisfaction Dashboard](DASH.png)
+![Customer Satisfaction Dashboard](DASH3.png)
 
-![Customer Satisfaction Dashboard](DASH2.png)
+![Customer Satisfaction Dashboard](DASH4.png)
 
 ## Key Findings
 
